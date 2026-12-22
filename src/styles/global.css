@@ -2231,8 +2231,115 @@ a:focus-visible {
    ========================================================================== */
 .footer {
   border-top: 1px solid var(--hair);
-  padding: 40px 0 48px;
+  padding: 36px 0 48px;
   background: var(--well);
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 20px 22px;
+  margin-bottom: 28px;
+  border-radius: var(--r-lg);
+  background: var(--pod);
+  border: 1px solid var(--hair);
+  box-shadow: var(--specular-subtle);
+}
+
+.footer-contact-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.footer-contact-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--celadon-bright);
+}
+
+.footer-contact-desc {
+  font-size: 13.5px;
+  color: var(--ink-3);
+}
+
+.contact-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 4px 4px 12px;
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  border: 1px solid var(--hair-strong);
+  box-shadow: var(--specular-subtle);
+  max-width: 100%;
+  transition: border-color 160ms var(--ease-fast);
+}
+
+.contact-capsule:hover {
+  border-color: var(--celadon-border);
+}
+
+.contact-mail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink);
+  min-width: 0;
+  padding: 4px 4px 4px 0;
+  transition: color 150ms var(--ease-fast);
+}
+
+.contact-mail-link:hover {
+  color: var(--celadon-bright);
+}
+
+.contact-mail-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--celadon-bright);
+  flex-shrink: 0;
+}
+
+.contact-mail-addr {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contact-copy-btn {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--r-xs);
+  border: 1px solid var(--hair);
+  background: var(--pod);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 550;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  transition: all 150ms var(--ease-fast);
+}
+
+.contact-copy-btn:hover {
+  border-color: var(--celadon-border);
+  color: var(--ink);
+}
+
+.contact-copy-btn.copied {
+  border-color: var(--ok-line);
+  background: var(--ok-wash);
+  color: var(--ok);
 }
 
 .footer-row {
@@ -2241,6 +2348,7 @@ a:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+  padding-top: 4px;
 }
 
 .footer-left {
